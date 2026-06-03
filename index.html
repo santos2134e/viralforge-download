@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ViralForge Studio - Download Oficial</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🚀 ViralForge Studio</div>
+            <div class="lang-switch">
+                <a href="#" onclick="switchLang('pt')">PT</a> | <a href="#" onclick="switchLang('en')">EN</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1 id="hero-title">Domine as Redes Sociais com IA</h1>
+            <p id="hero-subtitle">A ferramenta definitiva para criar conteúdo viral sem mostrar o rosto.</p>
+            <div class="cta-buttons">
+                <a href="https://github.com/santos2134e/viralforge-download/releases/latest" class="btn btn-primary">
+                    <i class="fas fa-download"></i> <span id="btn-download">Baixar Agora</span>
+                </a>
+                <a href="https://github.com/santos2134e/viralforge-download" class="btn btn-secondary">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="feature-card">
+                <i class="fas fa-robot"></i>
+                <h3 id="f1-title">Automação com IA</h3>
+                <p id="f1-desc">Scripts e narrações gerados automaticamente para seus vídeos.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-bolt"></i>
+                <h3 id="f2-title">Rápido e Simples</h3>
+                <p id="f2-desc">Interface intuitiva para você focar no que importa: o conteúdo.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-share-nodes"></i>
+                <h3 id="f3-title">Multi-plataforma</h3>
+                <p id="f3-desc">Formatos prontos para TikTok, Shorts e Instagram Reels.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ViralForge Studio. <span id="footer-text">Feito para criadores.</span></p>
+    </footer>
+
+    <script>
+        const translations = {
+            pt: {
+                title: "ViralForge Studio - Download Oficial",
+                heroTitle: "Domine as Redes Sociais com IA",
+                heroSubtitle: "A ferramenta definitiva para criar conteúdo viral sem mostrar o rosto.",
+                btnDownload: "Baixar Agora",
+                f1Title: "Automação com IA",
+                f1Desc: "Scripts e narrações gerados automaticamente para seus vídeos.",
+                f2Title: "Rápido e Simples",
+                f2Desc: "Interface intuitiva para você focar no que importa: o conteúdo.",
+                f3Title: "Multi-plataforma",
+                f3Desc: "Formatos prontos para TikTok, Shorts e Instagram Reels.",
+                footerText: "Feito para criadores."
+            },
+            en: {
+                title: "ViralForge Studio - Official Download",
+                heroTitle: "Dominate Social Media with AI",
+                heroSubtitle: "The ultimate tool for creating viral faceless content.",
+                btnDownload: "Download Now",
+                f1Title: "AI Automation",
+                f1Desc: "Automatically generated scripts and voiceovers for your videos.",
+                f2Title: "Fast & Simple",
+                f2Desc: "Intuitive interface so you can focus on what matters: the content.",
+                f3Title: "Multi-platform",
+                f3Desc: "Ready-made formats for TikTok, Shorts, and Instagram Reels.",
+                footerText: "Made for creators."
+            }
+        };
+
+        function switchLang(lang) {
+            const t = translations[lang];
+            document.title = t.title;
+            document.getElementById('hero-title').innerText = t.heroTitle;
+            document.getElementById('hero-subtitle').innerText = t.heroSubtitle;
+            document.getElementById('btn-download').innerText = t.btnDownload;
+            document.getElementById('f1-title').innerText = t.f1Title;
+            document.getElementById('f1-desc').innerText = t.f1Desc;
+            document.getElementById('f2-title').innerText = t.f2Title;
+            document.getElementById('f2-desc').innerText = t.f2Desc;
+            document.getElementById('f3-title').innerText = t.f3Title;
+            document.getElementById('f3-desc').innerText = t.f3Desc;
+            document.getElementById('footer-text').innerText = t.footerText;
+        }
+    </script>
+</body>
+</html>
